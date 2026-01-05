@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Deletion Request</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/jpeg" href="icon.png">
+</head>
+<body>
+    <div class="container">
+        <img src="icon.png" alt="App Icon" class="app-icon">
+
+        <h1>Request Data Deletion</h1>
+        <h2>Your Privacy Matters</h2>
+
+        <p class="description">
+            You have the right to request the deletion of your personal data associated with our game.
+            Please enter your in-game nickname below so we can locate and remove your data.
+        </p>
+
+        <form class="deletion-form" action="mailto:cristo.radani@gmail.com" method="post" enctype="text/plain">
+            <label for="nickname">What is your in-game nickname?</label>
+            <input
+                type="text"
+                id="nickname"
+                name="In-game nickname"
+                placeholder="Enter your nickname"
+                required
+            >
+
+            <button type="submit">Submit Deletion Request</button>
+        </form>
+
+        <p class="developer-info">
+            <strong>Developer:</strong> CRISTO<br>
+            <strong>Contact:</strong>
+            <a href="mailto:cristo.radani@gmail.com">cristo.radani@gmail.com</a>
+        </p>
+
+        <p class="developer-info">
+            We usually process deletion requests within <strong>14 business days</strong>.
+        </p>
+    </div>
+</body>
+</html>
